@@ -2,14 +2,16 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f6fff8;background:radial-gradient(ellipse at 77% 40%,#275d46,transparent 58%),#0b2b23;font:16px/1.45 Arial,sans-serif}button,a{color:inherit}button{font:inherit;font-weight:600;cursor:pointer;border:none;background:none;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0;transition:.18s}button:hover{filter:brightness(1.13);transform:translateY(-1px)}button:focus-visible{outline:3px solid #efa731}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}header,main,footer{width:min(1120px,90%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header{height:92px;border-bottom:1px solid #ffffff25}.logo{display:flex;align-items:center;gap:10px;font-size:27px;font-weight:700;letter-spacing:-1px}.logo svg{width:36px;height:36px;color:#b9fa79}.play{border:1px solid #ffffff60;padding:11px 20px;border-radius:40px;font-size:15px}main{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;padding:44px 0 52px;min-height:calc(100svh - 166px)}h1{font-size:clamp(54px,6.35vw,94px);line-height:1.01;letter-spacing:-.062em;margin:0 0 26px}em{color:#bcfa81;font-style:normal}.intro p{max-width:480px;color:#d4e4dc;font-size:clamp(18px,1.6vw,22px);margin:0 0 42px}.examples{display:flex;gap:14px;margin-top:16px}.example{flex-direction:column;align-items:start;gap:8px;font-size:15px;font-weight:400}.example img{width:clamp(105px,10vw,138px);aspect-ratio:1.35;object-fit:cover;border-radius:17px;border:3px solid transparent}.active img{border-color:#bcfa81}.active{color:#bcfa81}.phone{justify-self:center;width:min(389px,100%);background:#f6faf5;border-radius:46px;color:#17221e;border:9px solid #101818;box-shadow:0 0 0 2px #809189,0 30px 60px #011b18a8;overflow:hidden}.bar{padding:9px 24px 0;font-size:14px;font-weight:bold}.bar i{width:74px;height:19px;border-radius:30px;background:#101818;position:absolute;left:50%;transform:translateX(-50%)}.bar{position:relative}.bar svg{width:39px}.screen{padding:18px 19px 21px;min-height:492px}.screen h2{font-size:23px;margin:17px 0 12px;letter-spacing:-.65px}.screen .row{font-size:21px;letter-spacing:-.6px}.photo{width:100%;height:198px;object-fit:contain;background:#e4efe6;border-radius:22px;display:block}.primary,.secondary{width:100%;border-radius:36px;min-height:49px;font-size:16px;margin-top:13px;background:#13734c;color:white}.secondary{background:none;color:#116440;border:1px solid #789086}.note{font-size:14px;color:#526960;text-align:center;margin:15px auto 0}.nav{display:flex;justify-content:space-around;background:#e7f0e7;padding:12px 0 16px}.nav button{font-size:13px;flex-direction:column;gap:4px;min-width:72px}.nav svg{width:52px;padding:4px;height:30px;border-radius:25px}.on svg{background:#b6edca}.answer{padding:16px;border-radius:20px;background:#e1eee3;margin-top:12px}.answer p{margin:6px 0 12px}.answer strong{font-size:23px;display:block}.answer small{color:#176847;font-size:15px;font-weight:bold}.answer a{font-size:14px;color:#146944}.result{height:112px}.log{display:flex;gap:14px;text-align:left;width:100%;justify-content:start;padding:9px 0;border-bottom:1px solid #cadacf}.log img{width:60px;height:52px;object-fit:cover;border-radius:10px}footer{min-height:74px;color:#b5cbc1;border-top:1px solid #ffffff25;font-size:14px;gap:14px}footer button{font-weight:400}dialog{background:#0b241e;color:white;border:1px solid #537866;padding:14px;border-radius:22px;max-width:min(94%,560px)}dialog::backdrop{background:#000b}dialog video{max-width:100%;height:72svh;display:block;margin:auto;border-radius:12px}dialog .row{margin-bottom:10px}dialog button{min-width:40px;height:40px}.mobile{display:none}pre{white-space:pre-wrap;font:13px/1.4 Arial}#info{padding:22px}.mini{font-size:14px;color:#577066} 
 @media(max-width:820px){header{height:70px}.play{font-size:14px;padding:8px 13px}main{display:flex;flex-direction:column;gap:23px;padding:25px 0 34px}.intro{width:min(100%,389px)}h1{font-size:40px;margin-bottom:12px}h1 br{display:none}.intro p{display:none}.examples{margin-top:10px;gap:9px}.example{flex:1;font-size:14px;gap:4px}.example img{width:100%;height:64px}.phone{border:0;border-radius:28px;box-shadow:0 16px 38px #031b1655}.bar{display:none}.screen{min-height:0;padding:16px}.screen h2{margin:8px 0;font-size:21px}.photo{height:162px}.result{height:100px}.note{margin-top:10px}.nav{padding:8px 0}.primary,.secondary{min-height:45px;margin-top:10px}footer{flex-wrap:wrap;padding:16px 0}.mobile{display:inline}}
+ 
+.phone{display:flex;flex-direction:column}.screen{height:clamp(510px,67vh,630px);min-height:0;overflow:auto;scrollbar-width:thin}.nav button{min-width:0;flex:1;font-size:12px}.nav{flex:none}.screen input{width:100%;font:inherit;border:1px solid #8eac98;border-radius:16px;padding:12px;min-width:0;background:white;color:#142a21}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.chips button,.save{font-size:14px;border:1px solid #afc8bb;border-radius:19px;padding:7px 10px;color:#0e6647}.chips .picked{color:white;background:#136941}#items,.shelf{margin-top:12px}summary{cursor:pointer;font-weight:bold}.bubble{background:#e2eee6;border-radius:18px 18px 18px 4px;padding:12px;margin:6px 18px 6px 0;overflow-wrap:anywhere}.me{background:#146b48;color:white;margin:6px 0 6px 24px;border-radius:18px 18px 4px 18px}#thread{max-height:266px;overflow:auto;scrollbar-width:thin}form{display:flex;gap:6px}form button{padding:10px 12px;background:#156f4b;border-radius:16px;color:white}article{padding:14px;background:#e6f0e7;border-radius:16px;margin-bottom:12px}article p{margin:4px 0 10px}article a{color:#11643f;font-weight:bold}.pic{font-size:34px}.screen button:hover{filter:brightness(.93)}.screen .row button{min-height:34px}#tabs{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}#tabs button{padding:9px 14px;border:1px solid #739282;border-radius:40px;font-size:15px}#tabs .picked{color:#113325;background:#bcfa81;border-color:#bcfa81}.intro p{margin-bottom:20px}.phone{scroll-margin:10px} @media(max-width:820px){#tabs{display:none}.nav{order:-1}.screen{height:clamp(490px,72svh,650px)}.intro h1{font-size:34px}main{gap:16px}.phone{width:min(100%,405px)}.nav button{font-size:clamp(11px,3vw,13px)}}
 </style>
 <header><div class="logo"><svg viewBox="0 0 32 32"><path d="M5 24C1 7 19 10 27 3c1 16-3 26-18 23M3 30l16-15M12 21v-6"/></svg>EcoAI</div><button class="play" onclick="movie.showModal();film.play()"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></svg>Смотреть видео</button></header>
-<main><section class="intro"><h1>Куда сдать<br> <em>эту упаковку?</em></h1><p>Выберите фото. EcoAI определит материал и подскажет, с чем его сортировать и как хранить до сдачи.</p><b>Попробуйте на примере</b><div class="examples" id="examples"></div></section>
+<main><section class="intro"><h1>Куда сдать<br> <em>эту упаковку?</em></h1><p>Выберите фото. EcoAI определит материал и подскажет, с чем его сортировать и как хранить до сдачи.</p><div id="tabs"></div><b>Попробуйте на примере</b><div class="examples" id="examples"></div></section>
 <section class="phone" id="phone"><div class="bar row">9:41<i></i><svg viewBox="0 0 43 23"><path d="M1 16v-2m4 2v-5m4 5V8m4 8V5M20 6h19v10H20zM42 10v2M23 9h12v4H23z"/></svg></div><div class="screen" id="screen" aria-live="polite"></div><div class="nav" id="nav"></div></section></main>
 <footer><span>EcoAI · Интерактивная демоверсия</span><button onclick="info.showModal()">О модели и фотографиях</button></footer>
 <input hidden id="upload" type="file" accept="image/*"><input hidden id="camera" type="file" accept="image/*" capture="environment">
 <dialog id="movie" onclose="film.pause()"><div class="row"><b>Запись с Android</b><button onclick="movie.close()" aria-label="Закрыть">✕</button></div><video id="film" controls playsinline preload="none" src="demo.mp4"></video></dialog>
-<dialog id="info"><div class="row"><b>Как работает EcoAI</b><button onclick="info.close()" aria-label="Закрыть">✕</button></div>В браузере работает та же небольшая нейросеть, что и в демонстрационной сборке Android. Она сравнивает цвета и контраст изображения. Лучше всего подходят снимки одного предмета на светлом фоне.<p>Модель верно определила около 71% фотографий на проверочной выборке TrashNet. На бытовых фото она может ошибаться. Подсказки для каждого материала подготовлены заранее. Условия приёма проверьте у местного оператора.</p>Фото и история остаются в этой вкладке до перезагрузки. В видео показана версия для Android. Здесь доступны сканер, история и справочник.<p>Примеры фото из <a href="https://github.com/garythung/trashnet" target="_blank" rel="noopener">TrashNet</a>.</p><pre>MIT License
+<dialog id="info"><div class="row"><b>Как работает EcoAI</b><button onclick="info.close()" aria-label="Закрыть">✕</button></div>В браузере работает та же небольшая нейросеть, что и в демонстрационной сборке Android. Она сравнивает цвета и контраст изображения. Лучше всего подходят снимки одного предмета на светлом фоне.<p>Модель верно определила около 71% фотографий на проверочной выборке TrashNet. На бытовых фото она может ошибаться. Подсказки для каждого материала подготовлены заранее. Условия приёма проверьте у местного оператора.</p>Фото и история остаются в этой вкладке до перезагрузки. В видео показана версия для Android. Помощник подбирает ответы из справочника по сходству вопроса с примерами. В магазине можно составить список и перейти к поиску у продавцов.<p>Примеры фото из <a href="https://github.com/garythung/trashnet" target="_blank" rel="noopener">TrashNet</a>.</p><pre>MIT License
 
 Copyright (c) 2017 Gary Thung
 
@@ -55,19 +57,94 @@ const pics=['data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgH
 let selected=pics[0],ticket=0
 const icon=d=>'<svg viewBox="0 0 24 24"><path d="'+d+'"/></svg>',paths=['M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5M2 12h20','M3 12a9 9 0 1 1 3 7M3 5v7h6m3-5v6l4 2','M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15','M3 6h5l2-3h4l2 3h5v14H3ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0','M3 3h18v18H3zM3 17l6-6 4 4 3-3 5 5M16 8h.1']
 const panel=document.getElementById('screen')
+const topics=[
+ ['картон картонная коробка гофрокартон коробка от посылки картонку',0],
+ ['бумага бумагу макулатура газеты журналы тетрадь офисная бумага бумажные листы',1],
+ ['пластик пластиковая бутылка бутылку из под воды пэт pet 01 пластмасса флакон пакет пленка пластиковый контейнер',2],
+ ['стекло стеклянная бутылка стеклянная банка стеклотара стеклянную банку',3],
+ ['металл алюминиевая банка жестяная банка алюминий консервная банка банка из под колы железо жестянка',4],
+ ['коробка от пиццы жирный картон грязная бумага пятна масла',6],
+ ['тетрапак тетра пак пакет от молока коробка из под сока упаковка от сока',7],
+ ['одежда текстиль старые вещи джинсы футболка ткань',8],
+ ['батарейки батарейка батарейку аккумулятор',9],
+ ['электроника техника телефон старый ноутбук зарядка провода',10],
+ ['как организовать сортировку дома куда складывать вторсырье дома с чего начать контейнеры какие коробки купить',11],
+ ['где сдать адрес ближайший пункт приема карта рядом со мной',12]
+]
+const guide=[...data,
+ ['Коробка от пиццы','Бумага и картон','Отделите чистую часть от жирной. Уточните у пункта приёма требования к картону с пятнами.','Храните чистую часть отдельно от остатков еды.'],
+ ['Пакеты от молока и сока','Многослойная упаковка','Проверьте маркировку. Для комбинированной упаковки найдите пункт, который отдельно принимает пакеты для напитков.','Пустой пакет ополосните, высушите и сложите.'],
+ ['Одежда','Текстиль','Пригодные вещи можно передать для повторного использования. Для изношенных уточните условия сбора текстиля.','Уберите чистые сухие вещи в отдельный пакет.'],
+ ['Батарейки','Специальный сбор','Выберите специализированный пункт приёма батареек и проверьте, какие типы он принимает.','Сверьтесь с инструкцией производителя.'],
+ ['Электроника','Специальный сбор','Найдите пункт приёма техники. Перед передачей телефона сохраните нужные данные и удалите личную информацию.','Уточните правила передачи у оператора.'],
+ ['Сортировка дома','Организация','Начните с двух ёмкостей для сухой бумаги и пустой упаковки. Подпишите их и уточните, что принимает ближайший пункт.','Для маленькой кухни подойдут складные сумки.'],
+ ['Пункты приёма','Поиск','В картах вашего города введите «приём вторсырья» и название материала. Сверьте адрес, часы и перечень материалов с оператором.','В демо нет базы проверенных адресов.']
+]
+const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9 ]/g,' ').split(/ +/).filter(w=>w.length>1&&!['как','куда','хранить','сдать','выкинуть','выбросить','можно','мне','что','делать','перед','или','для','ли','это','нужно','из','под','от','со','привет'].includes(w))
+function vector(s){
+ let v=new Set()
+ for(let w of norm(s)) {let t=' '+w+' ';for(let i=0;i<t.length-2;i++)v.add(t.slice(i,i+3))}
+ return [...v]
+}
+const training=topics.map(([s,id])=>[vector(s),id])
+const weight=t=>Math.log(15/(1+training.filter(([v])=>v.includes(t)).length))+1
+function classify(q){
+ let v=vector(q),total=v.reduce((n,t)=>n+weight(t),0)
+ if(!total||/^(банк[ауи]|бутылк[ауи])$/.test(norm(q).join(' ')))return 5
+ let best=0,id=5
+ for(let [features,j] of training){
+ let score=v.reduce((n,t)=>n+(features.includes(t)?weight(t):0),0)/total
+ if(score>best){best=score;id=j}
+ }
+ return best>=.45?id:5
+}
+const products=[
+ ['Короб для бумаги','Бумага','Плоский ящик с крышкой для листов А4 и газет.','ящик для хранения бумаги А4 с крышкой','📦'],
+ ['Высокий контейнер','Пластик','Для пустых бутылок и пластиковых флаконов.','контейнер для раздельного сбора 30 л','🧴'],
+ ['Ящик с перегородками','Стекло','Жёсткие стенки и ячейки для стеклянных бутылок.','пластиковый ящик для бутылок с ячейками','🍾'],
+ ['Ведро с ручкой','Металл','Моющаяся ёмкость для пустых банок.','ведро с крышкой и ручкой 12 л','🪣'],
+ ['Сумки для сортировки','Наборы','Три складные сумки с ручками для поездок в пункт приёма.','набор сумок для раздельного сбора вторсырья','🛍️'],
+ ['Наклейки для контейнеров','Наборы','Помогут всей семье отличать контейнеры.','наклейки для раздельного сбора мусора','🏷️']]
+let chats=[],basket=new Set(),filter='Все',only=false,context=-1
+function cards(q=''){
+ let ids=topics.filter(([s,i])=>!q||[s,...guide[i].slice(0,2)].join(' ').toLowerCase().includes(q.trim().toLowerCase())).map(x=>x[1])
+ document.getElementById('items').innerHTML=ids.map(i=>{let [v,t,s,h]=guide[i];return '<details class="answer"><summary>'+v+'</summary><p>'+s+'</p>'+h+'<button class="secondary" onclick="askAbout('+i+')">Спросить помощника</button></details>'}).join('')||'Ничего не найдено. Попробуйте название материала.'
+}
+function askAbout(i){context=i;show(3);ask('Как хранить?');focusPhone()}
+function talk(text,user=false){let el=document.createElement('div');el.className=user?'bubble me':'bubble';el.textContent=text;thread.append(el)}
+function ask(q){
+ q=q.trim().slice(0,220);if(!q)return
+ let id=classify(q)
+ if(context>=0&&id===5&&/^(как хранить|как подготовить|куда сдать|куда выбросить|как его хранить|как её хранить)[? ]*$/i.test(q))id=context
+ let [title,,rule,store]=guide[id]
+ let answer=id===5?'Уточните предмет и материал. Например, «стеклянная банка» или «коробка от пиццы». Если материал неизвестен, попробуйте сканер.':title+'. '+(/хран|складыв/i.test(q)?store+' '+rule:rule+' '+store)
+ context=id===5?-1:id;chats.push([q,answer]);talk(q,true);talk(answer);question.value='';thread.scrollTop=thread.scrollHeight
+}
+function shop(){
+ let all=['Все',...new Set(products.map(p=>p[1]))]
+ document.getElementById('products').innerHTML='<div class="chips">'+all.map((t,i)=>'<button class="'+(!only&&filter===t?'picked':'')+'" onclick="filter=this.textContent;only=false;shop()">'+t+'</button>').join('')+'<button class="'+(only?'picked':'')+'" onclick="only=!only;shop()">Мой список ('+basket.size+')</button></div><div class="shelf">'+(products.map(([title,type,desc,key,pic],i)=> (only?!basket.has(i):filter!=='Все'&&filter!==type)?'':'<article><div class="row"><span class="pic">'+pic+'</span><button class="save" onclick="basket.has('+i+')?basket.delete('+i+'):basket.add('+i+');shop()">'+(basket.has(i)?'✓ Убрать':'+ В список')+'</button></div><b>'+title+'</b><p>'+desc+'</p><a target="_blank" rel="noopener noreferrer" href="https://market.yandex.ru/search?text='+encodeURIComponent(key)+'">Найти на Маркете</a></article>').join('')||'Список пуст. Добавьте товары из каталога.')+'</div>'
+}
+
 function show(tab=0,id=-1){
  ticket++
  examples.innerHTML=pics.map((v,i)=>'<button class="example '+(selected===v?'active':'')+'" onclick="choose(pics['+i+'])"><img src="'+v+'" alt="">'+names[i]+'</button>').join('')
- nav.innerHTML=['Сканер','История','Справочник'].map((v,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="show('+i+')">'+icon(paths[i])+v+'</button>').join('')
- let html='<div class="row"><b>EcoAI</b><button aria-label="О демо" onclick="info.showModal()">'+icon('M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v1')+'</button></div>'
+ const titles=['Сканер','История','Справочник','Помощник','Магазин'],ids=[0,2,3,4],icons=[paths[0],paths[1],paths[2],'M3 4h18v13H9l-5 4v-4H3ZM8 10h.2M12 10h.2M16 10h.2','M2 3h3l3 12h11l3-9H6M10 20a1 1 0 1 0 0-2 1 1 0 1 0 0 2M18 20a1 1 0 1 0 0-2 1 1 0 1 0 0 2']
+ nav.innerHTML=ids.map(i=>'<button class="'+(tab===i?'on':'')+'" onclick="show('+i+')">'+icon(icons[i])+titles[i]+'</button>').join('')
+ tabs.innerHTML=ids.map(i=>'<button class="'+(tab===i?'picked':'')+'" onclick="show('+i+')">'+titles[i]+'</button>').join('')
+ let html='<div class="row"><b>EcoAI</b><button aria-label="История" onclick="show(1)">'+icon(paths[1])+'</button></div>'
  if(tab===1)html+='<h2>История сканирований</h2>'+(logs.length?logs.map(([src,i],j)=>'<button class="log" onclick="restore('+j+')"><img src="'+src+'" alt="">'+data[i][0]+'</button>').join('')+'<button class="secondary" onclick="logs.length=0;show(1)">Очистить историю</button>':'Здесь появятся результаты сканирований за этот сеанс.')
- else if(tab===2)html+='<h2>Как сортировать</h2>'+data.slice(0,5).map(([v,t,s,h])=>'<details class="answer"><summary>'+v+'</summary><p>'+s+'</p>'+h+'</details>').join('')
+ else if(tab===2)html+='<h2>Справочник</h2><input placeholder="Найти предмет или материал" aria-label="Поиск" oninput="cards(this.value)"><div id="items"></div>'
+ else if(tab===3)html+='<h2>ИИ-помощник</h2><p class="mini">Подбираю ответ из справочника EcoAI. Условия приёма зависят от города.</p><div id="thread" aria-live="polite"></div><div class="chips"><button onclick="ask(this.textContent)">Коробка от пиццы</button><button onclick="ask(this.textContent)">Куда сдать батарейки?</button><button onclick="ask(this.textContent)">Как хранить?</button></div><form onsubmit="event.preventDefault();ask(question.value)"><input id="question" placeholder="Задайте вопрос" maxlength="220" required><button>Спросить</button></form>'
+ else if(tab===4)html+='<h2>Магазин</h2><div class="mini">Подберите товары для дома. Цены, наличие и оформление заказа доступны на Яндекс Маркете.</div><div id="products"></div>'
  else {
  html+='<h2>'+(id<0?'Что это за предмет?':'Результат сканирования')+'</h2><img class="photo '+(id>=0?'result':'')+'" src="'+selected+'" alt="Выбранное фото" id="photo">'
  if(id<0)html+='<button class="primary" onclick="scan(this)">'+icon(paths[0])+'Распознать фото</button><div class="row" style="gap:8px"><button class="secondary" onclick="upload.click()">'+icon(paths[4])+'Галерея</button><button class="secondary" onclick="camera.click()">'+icon(paths[3])+'Камера</button></div><p class="note">Фото обрабатывается в браузере.<br>Модель может ошибаться.</p>'
- else{let [v,t,s,h]=data[id];html+='<div class="answer"><small>'+t+'</small><strong>'+v+'</strong><p>'+s+'</p>'+(h?'<b>Как хранить до сдачи</b><p>'+h+'</p>':'')+(id===0?'<a target="_blank" rel="noopener" href="https://sobirator.ru/chto-kuda-sdavat/fraktsii-chto-kuda_5.html">Справочник Собиратора</a>':'')+'</div><button class="primary" onclick="show()">Другой снимок</button><div class="note">Проверьте маркировку и местные правила.</div>'}
+ else{let [v,t,s,h]=data[id];html+='<div class="answer"><small>'+t+'</small><strong>'+v+'</strong><p>'+s+'</p>'+(h?'<b>Как хранить до сдачи</b><p>'+h+'</p>':'')+(id===0?'<a target="_blank" rel="noopener" href="https://sobirator.ru/chto-kuda-sdavat/fraktsii-chto-kuda_5.html">Справочник Собиратора</a>':'')+'</div><button class="primary" onclick="show()">Другой снимок</button>'+(id===5?'<button class="secondary" onclick="show(3)">Уточнить у помощника</button>':'<button class="secondary" onclick="filter=products['+[0,0,1,2,3][id]+'][1];only=false;show(4)">Подобрать контейнер</button>')+'<div class="note">Проверьте маркировку и местные правила.</div>'}
  }
- panel.innerHTML=html
+ panel.innerHTML=html;panel.scrollTop=0
+ if(tab===2)cards()
+ if(tab===3){if(!chats.length)talk('Что хотите сдать? Напишите название предмета или выберите пример.');for(let [q,a] of chats){talk(q,true);talk(a)}thread.scrollTop=thread.scrollHeight}
+ if(tab===4)shop()
 }
 function choose(v){selected=v;show();focusPhone()}
 function focusPhone(){if(innerWidth<=820)phone.scrollIntoView({behavior:'smooth',block:'start'})}
